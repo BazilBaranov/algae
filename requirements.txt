@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+
+torch
+torchvision
+
+ultralytics
+omegaconf
+pillow
+numpy
+matplotlib
